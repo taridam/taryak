@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeMaster - آموزش تایپ ده انگشتی</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TypeMaster</h1>
+            <nav>
+                <button class="nav-btn active" data-mode="practice">تمرین</button>
+                <button class="nav-btn" data-mode="test">سنجش سرعت</button>
+                <button class="nav-btn" data-mode="race">مسابقه</button>
+            </nav>
+        </header>
+
+        <main>
+            <div class="stats-bar">
+                <div class="stat">
+                    <span class="stat-label">سرعت</span>
+                    <span class="stat-value" id="wpm">0</span>
+                    <span class="stat-unit">کلمه/دقیقه</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">دقت</span>
+                    <span class="stat-value" id="accuracy">100</span>
+                    <span class="stat-unit">درصد</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">زمان</span>
+                    <span class="stat-value" id="timer">0:00</span>
+                    <span class="stat-unit"></span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">خطاها</span>
+                    <span class="stat-value" id="errors">0</span>
+                    <span class="stat-unit"></span>
+                </div>
+            </div>
+
+            <div class="typing-area">
+                <div class="text-display" id="textDisplay"></div>
+                <textarea id="inputField" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+            </div>
+
+            <div class="keyboard-hint" id="keyboardHint">
+                <div class="key-row">
+                    <span class="key">ق</span><span class="key">ث</span><span class="key">و</span><span class="key">م</span><span class="key">ک</span><span class="key">گ</span><span class="key">ل</span><span class="key">ا</span><span class="key">ه</span><span class="key">ی</span>
+                </div>
+                <div class="key-row">
+                    <span class="key">ش</span><span class="key">س</span><span class="key">ی</span><span class="key">ب</span><span class="key">ت</span><span class="key">ن</span><span class="key">م</span><span class="key">ئ</span><span class="key">ظ</span><span class="key">ط</span>
+                </div>
+                <div class="key-row">
+                    <span class="key">ز</span><span class="key">ر</span><span class="key">ذ</span><span class="key">د</span><span class="key">پ</span><span class="key">چ</span><span class="key">ج</span><span class="key">ح</span><span class="key">خ</span><span class="key">ف</span>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="restartBtn" class="btn-primary">شروع مجدد</button>
+                <button id="startBtn" class="btn-primary">شروع</button>
+            </div>
+
+            <div class="results-modal" id="resultsModal">
+                <div class="modal-content">
+                    <h2>نتایج</h2>
+                    <div class="result-stats">
+                        <div class="result-item">
+                            <span class="result-label">سرعت نهایی</span>
+                            <span class="result-value" id="finalWpm">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">دقت نهایی</span>
+                            <span class="result-value" id="finalAccuracy">0%</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">کل کلمات</span>
+                            <span class="result-value" id="totalWords">0</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">خطاها</span>
+                            <span class="result-value" id="totalErrors">0</span>
+                        </div>
+                    </div>
+                    <button id="closeModal" class="btn-primary">بستن</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

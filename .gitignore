@@ -1,0 +1,27 @@
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+target/
+
+# Logs
+*.log
+server.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Package lock files
+package-lock.json
+.yarn/
+npm-debug.log*
+
+# Vite specific
+.vite/
+
+```
